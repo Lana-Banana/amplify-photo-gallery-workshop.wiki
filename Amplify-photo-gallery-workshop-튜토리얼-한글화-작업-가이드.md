@@ -3,6 +3,7 @@
 
 1. Fork repository
 - https://github.com/awskrug/amplify-photo-gallery-workshop 레퍼지토리를 Fork 합니다.
+![Uploading step1_fork.png…]()
 
 
 2. Issue 생성
