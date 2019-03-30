@@ -5,7 +5,7 @@
 
  **https://github.com/awskrug/amplify-photo-gallery-workshop** 레퍼지토리를 Fork 합니다.
 
-이미지와 같이 **Fork** 버튼 클릭
+- 이미지와 같이 **Fork** 버튼 클릭
 
 <img width="1191" alt="step1_fork" src="https://user-images.githubusercontent.com/17902818/55273554-590b3680-5310-11e9-9ce8-a7bcdede659a.png">
 
@@ -13,14 +13,32 @@
 
 ## 2. Issue 생성
 한글화 작업 대상 챕터를 고른 후, 이슈를 생성하여 챕터를 본인에게 할당합니다.
+** 한글화작업 라벨 붙여주세요!
 
+작업 대상 : amplify-photo-gallery-workshop/content
+ - 10_prerequisites
+ - 20_getting_started
+ - 30_adding_auth
+ - 40_graphql
+ - 50_working_with_albums
+ - 60_managing_photos
+ - 70_generating_thumbnails
+ - 110_ai
+ - 120_deploying
+ - 130_wrapping_up
+ - 140_bonus
+
+<img width="1116" alt="step2_create issue" src="https://user-images.githubusercontent.com/17902818/55273590-dd5db980-5310-11e9-95cc-5c878a0c363f.png">
 
 
 ## 3. 한글화 작업
-- 포크해온 Repository에서 번역 작업을 합니다.
+포크해온 Repository에서 번역 작업을 합니다. (Commit & Push)
 
 ## 4. Pull Request 생성
-- 작업이 완료 되면 Pull Request를 생성합니다.
+작업이 완료 되면 Pull Request를 생성합니다.
+- base repository: awskrug/amplify-photo-gallery-workshop (base branch : master)
+- head repository : 본인계정/amplify-photo-gallery-workshop (copare branch: master) (fork)
+
 
 
 ## 5. 리뷰 후 머지됩니다.
